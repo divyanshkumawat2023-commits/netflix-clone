@@ -70,3 +70,24 @@ body{
     background-size: cover;
     color:white;
 }
+
+.trending{
+    padding: 70px;
+}
+.trending h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.movie-row{
+    display:flex;
+    gap: 20px;
+}
+.movie-row img{
+    width: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition:0.3s;
+}
+.movie-row img:hover{
+    transform: scale(1.08);
+}
